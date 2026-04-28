@@ -12,16 +12,16 @@ export const LEVELS = {
         ],
         movingPlatforms: [],
         spikes: [
-            { x: 400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 }
+            { x: 700, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1500, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 }
         ],
         coins: [
-            { x: 300, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
-            { x: 500, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
-            { x: 700, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
+            { x: 400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
+            { x: 600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
             { x: 900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
-            { x: 1100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 }
+            { x: 1200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
+            { x: 1400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 }
         ],
         finish: { x: 1900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 80 },
         playerStart: { x: 100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 }
@@ -37,22 +37,22 @@ export const LEVELS = {
         ],
         movingPlatforms: [],
         spikes: [
-            { x: 300, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1500, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 }
+            { x: 700, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1000, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1300, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 }
         ],
         coins: [
-            { x: 200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
             { x: 400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
-            { x: 600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 150 },
-            { x: 800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
+            { x: 600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
+            { x: 800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 150 },
             { x: 1000, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
-            { x: 1200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 150 },
-            { x: 1400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
-            { x: 1600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 }
+            { x: 1200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
+            { x: 1400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 150 },
+            { x: 1600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
+            { x: 1800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 }
         ],
         finish: { x: 2400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 80 },
         playerStart: { x: 100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 }
@@ -65,23 +65,23 @@ export const LEVELS = {
         groundHeight: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT,
         platforms: [
             { x: 0, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT, width: 3000, height: GAME_CONSTANTS.GROUND_HEIGHT },
-            { x: 500, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 80, width: 100, height: 20 },
-            { x: 900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120, width: 120, height: 20 },
-            { x: 1400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100, width: 100, height: 20 },
-            { x: 1800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 80, width: 150, height: 20 },
-            { x: 2200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120, width: 100, height: 20 }
+            { x: 700, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 80, width: 100, height: 20 },
+            { x: 1100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120, width: 120, height: 20 },
+            { x: 1600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100, width: 100, height: 20 },
+            { x: 2000, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 80, width: 150, height: 20 },
+            { x: 2400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120, width: 100, height: 20 }
         ],
         movingPlatforms: [],
         spikes: [
-            { x: 400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
             { x: 700, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1000, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
             { x: 1300, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1500, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
             { x: 2100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 2400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 2600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 }
+            { x: 2300, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 }
         ],
         coins: [
             { x: 500, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120 },
@@ -106,13 +106,13 @@ export const LEVELS = {
         groundHeight: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT,
         platforms: [
             { x: 0, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT, width: 3500, height: GAME_CONSTANTS.GROUND_HEIGHT },
-            { x: 800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100, width: 100, height: 20 },
-            { x: 1800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 80, width: 120, height: 20 },
-            { x: 2800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100, width: 100, height: 20 }
+            { x: 900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100, width: 100, height: 20 },
+            { x: 1900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 80, width: 120, height: 20 },
+            { x: 2900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100, width: 100, height: 20 }
         ],
         movingPlatforms: [
             { 
-                x: 500, 
+                x: 700, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 80, 
                 width: 100, 
                 height: 20, 
@@ -121,7 +121,7 @@ export const LEVELS = {
                 direction: 'horizontal' 
             },
             { 
-                x: 1200, 
+                x: 1300, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120, 
                 width: 80, 
                 height: 20, 
@@ -130,7 +130,7 @@ export const LEVELS = {
                 direction: 'vertical' 
             },
             { 
-                x: 2000, 
+                x: 2100, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100, 
                 width: 120, 
                 height: 20, 
@@ -139,7 +139,7 @@ export const LEVELS = {
                 direction: 'horizontal' 
             },
             { 
-                x: 2500, 
+                x: 2600, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 80, 
                 width: 100, 
                 height: 20, 
@@ -148,7 +148,7 @@ export const LEVELS = {
                 direction: 'vertical' 
             },
             { 
-                x: 3000, 
+                x: 3100, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120, 
                 width: 100, 
                 height: 20, 
@@ -158,36 +158,35 @@ export const LEVELS = {
             }
         ],
         spikes: [
-            { x: 300, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1700, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 2200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 2400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 2700, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 2900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 3200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 }
+            { x: 700, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1000, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1300, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1500, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2300, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 3100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 3300, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 }
         ],
         coins: [
-            { x: 500, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120 },
+            { x: 400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120 },
             { x: 600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120 },
             { x: 800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 140 },
-            { x: 900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
-            { x: 1200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 160 },
-            { x: 1280, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120 },
-            { x: 1800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120 },
-            { x: 1920, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 80 },
-            { x: 2000, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 140 },
-            { x: 2120, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
-            { x: 2500, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120 },
+            { x: 1000, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
+            { x: 1300, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 160 },
+            { x: 1380, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120 },
+            { x: 1900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120 },
+            { x: 2020, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 80 },
+            { x: 2100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 140 },
+            { x: 2220, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
             { x: 2600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120 },
-            { x: 2800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 140 },
-            { x: 2900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
-            { x: 3000, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 160 },
-            { x: 3100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120 }
+            { x: 2700, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120 },
+            { x: 2900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 140 },
+            { x: 3000, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
+            { x: 3100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 160 },
+            { x: 3200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120 }
         ],
         finish: { x: 3400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 80 },
         playerStart: { x: 100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 }
@@ -209,7 +208,7 @@ export const LEVELS = {
         ],
         movingPlatforms: [
             { 
-                x: 400, 
+                x: 700, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 80, 
                 width: 100, 
                 height: 20, 
@@ -218,7 +217,7 @@ export const LEVELS = {
                 direction: 'horizontal' 
             },
             { 
-                x: 800, 
+                x: 1100, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120, 
                 width: 80, 
                 height: 20, 
@@ -227,7 +226,7 @@ export const LEVELS = {
                 direction: 'vertical' 
             },
             { 
-                x: 1000, 
+                x: 1300, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100, 
                 width: 100, 
                 height: 20, 
@@ -236,7 +235,7 @@ export const LEVELS = {
                 direction: 'horizontal' 
             },
             { 
-                x: 1400, 
+                x: 1700, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 80, 
                 width: 80, 
                 height: 20, 
@@ -245,7 +244,7 @@ export const LEVELS = {
                 direction: 'vertical' 
             },
             { 
-                x: 1600, 
+                x: 1900, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100, 
                 width: 100, 
                 height: 20, 
@@ -254,7 +253,7 @@ export const LEVELS = {
                 direction: 'horizontal' 
             },
             { 
-                x: 2000, 
+                x: 2300, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120, 
                 width: 80, 
                 height: 20, 
@@ -263,7 +262,7 @@ export const LEVELS = {
                 direction: 'vertical' 
             },
             { 
-                x: 2200, 
+                x: 2500, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100, 
                 width: 100, 
                 height: 20, 
@@ -272,7 +271,7 @@ export const LEVELS = {
                 direction: 'horizontal' 
             },
             { 
-                x: 2600, 
+                x: 2900, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 80, 
                 width: 80, 
                 height: 20, 
@@ -281,7 +280,7 @@ export const LEVELS = {
                 direction: 'vertical' 
             },
             { 
-                x: 2800, 
+                x: 3100, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100, 
                 width: 100, 
                 height: 20, 
@@ -290,7 +289,7 @@ export const LEVELS = {
                 direction: 'horizontal' 
             },
             { 
-                x: 3200, 
+                x: 3500, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120, 
                 width: 80, 
                 height: 20, 
@@ -299,7 +298,7 @@ export const LEVELS = {
                 direction: 'vertical' 
             },
             { 
-                x: 3600, 
+                x: 3700, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100, 
                 width: 100, 
                 height: 20, 
@@ -309,25 +308,22 @@ export const LEVELS = {
             }
         ],
         spikes: [
-            { x: 200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1000, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 2000, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 2200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 2400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 2600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 2800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 3000, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 3200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 3400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 3600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 3800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 }
+            { x: 700, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1300, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1500, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1700, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2300, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2500, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2700, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 3100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 3300, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 3500, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 3700, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 }
         ],
         coins: [
             { x: 300, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },
@@ -388,7 +384,7 @@ export const LEVELS = {
         ],
         movingPlatforms: [
             { 
-                x: 300, 
+                x: 700, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100, 
                 width: 80, 
                 height: 20, 
@@ -397,7 +393,7 @@ export const LEVELS = {
                 direction: 'horizontal' 
             },
             { 
-                x: 600, 
+                x: 1000, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120, 
                 width: 60, 
                 height: 20, 
@@ -406,7 +402,7 @@ export const LEVELS = {
                 direction: 'vertical' 
             },
             { 
-                x: 800, 
+                x: 1200, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100, 
                 width: 80, 
                 height: 20, 
@@ -415,7 +411,7 @@ export const LEVELS = {
                 direction: 'horizontal' 
             },
             { 
-                x: 1100, 
+                x: 1500, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 140, 
                 width: 60, 
                 height: 20, 
@@ -424,7 +420,7 @@ export const LEVELS = {
                 direction: 'vertical' 
             },
             { 
-                x: 1300, 
+                x: 1700, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120, 
                 width: 80, 
                 height: 20, 
@@ -433,7 +429,7 @@ export const LEVELS = {
                 direction: 'horizontal' 
             },
             { 
-                x: 1600, 
+                x: 2000, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100, 
                 width: 60, 
                 height: 20, 
@@ -442,7 +438,7 @@ export const LEVELS = {
                 direction: 'vertical' 
             },
             { 
-                x: 1800, 
+                x: 2200, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 140, 
                 width: 80, 
                 height: 20, 
@@ -451,7 +447,7 @@ export const LEVELS = {
                 direction: 'horizontal' 
             },
             { 
-                x: 2100, 
+                x: 2500, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120, 
                 width: 60, 
                 height: 20, 
@@ -460,7 +456,7 @@ export const LEVELS = {
                 direction: 'vertical' 
             },
             { 
-                x: 2300, 
+                x: 2700, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100, 
                 width: 80, 
                 height: 20, 
@@ -469,7 +465,7 @@ export const LEVELS = {
                 direction: 'horizontal' 
             },
             { 
-                x: 2600, 
+                x: 3000, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 140, 
                 width: 60, 
                 height: 20, 
@@ -478,7 +474,7 @@ export const LEVELS = {
                 direction: 'vertical' 
             },
             { 
-                x: 2800, 
+                x: 3200, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120, 
                 width: 80, 
                 height: 20, 
@@ -487,7 +483,7 @@ export const LEVELS = {
                 direction: 'horizontal' 
             },
             { 
-                x: 3100, 
+                x: 3500, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100, 
                 width: 60, 
                 height: 20, 
@@ -496,7 +492,7 @@ export const LEVELS = {
                 direction: 'vertical' 
             },
             { 
-                x: 3300, 
+                x: 3700, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 140, 
                 width: 80, 
                 height: 20, 
@@ -505,7 +501,7 @@ export const LEVELS = {
                 direction: 'horizontal' 
             },
             { 
-                x: 3600, 
+                x: 4000, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120, 
                 width: 60, 
                 height: 20, 
@@ -514,63 +510,41 @@ export const LEVELS = {
                 direction: 'vertical' 
             },
             { 
-                x: 3800, 
+                x: 4200, 
                 y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100, 
                 width: 80, 
                 height: 20, 
                 moveRange: 150, 
                 speed: 4, 
-                direction: 'horizontal' 
-            },
-            { 
-                x: 4100, 
-                y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 140, 
-                width: 60, 
-                height: 20, 
-                moveRange: 120, 
-                speed: 4, 
-                direction: 'vertical' 
-            },
-            { 
-                x: 4300, 
-                y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 120, 
-                width: 80, 
-                height: 20, 
-                moveRange: 150, 
-                speed: 5, 
                 direction: 'horizontal' 
             }
         ],
         spikes: [
-            { x: 150, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 300, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 450, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 750, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1050, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1350, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1500, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1650, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 1950, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 2100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 2250, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 2400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 2550, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 2700, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 2850, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 3000, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 3150, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 3300, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 3450, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 3600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 3750, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 3900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 4050, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 4200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
-            { x: 4350, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 }
+            { x: 700, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 850, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1000, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1150, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1300, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1450, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1600, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1750, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 1900, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2050, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2350, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2500, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2650, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2800, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 2950, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 3100, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 3250, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 3400, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 3550, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 3700, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 3850, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 4000, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 4150, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 },
+            { x: 4300, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 20 }
         ],
         coins: [
             { x: 200, y: GAME_CONSTANTS.CANVAS_HEIGHT - GAME_CONSTANTS.GROUND_HEIGHT - 100 },

@@ -29,6 +29,8 @@ class Game {
         this.currentSkin = 'default';
         this.unlockedSkins = ['default'];
         
+        this.unlockedLevels = [1];
+        
         this.player = null;
         this.platforms = [];
         this.movingPlatforms = [];
@@ -59,10 +61,12 @@ class Game {
         const savedTotalCoins = Utils.loadFromLocalStorage('totalCoins', 0);
         const savedUnlockedSkins = Utils.loadFromLocalStorage('unlockedSkins', ['default']);
         const savedCurrentSkin = Utils.loadFromLocalStorage('currentSkin', 'default');
+        const savedUnlockedLevels = Utils.loadFromLocalStorage('unlockedLevels', [1]);
         
         this.totalCoins = savedTotalCoins;
         this.unlockedSkins = savedUnlockedSkins;
         this.currentSkin = savedCurrentSkin;
+        this.unlockedLevels = savedUnlockedLevels;
     }
     
     // 保存游戏数据
@@ -70,6 +74,21 @@ class Game {
         Utils.saveToLocalStorage('totalCoins', this.totalCoins);
         Utils.saveToLocalStorage('unlockedSkins', this.unlockedSkins);
         Utils.saveToLocalStorage('currentSkin', this.currentSkin);
+        Utils.saveToLocalStorage('unlockedLevels', this.unlockedLevels);
+    }
+    
+    // 解锁下一关
+    unlockNextLevel() {
+        const nextLevel = this.currentLevel + 1;
+        if (nextLevel <= getTotalLevels() && !this.unlockedLevels.includes(nextLevel)) {
+            this.unlockedLevels.push(nextLevel);
+            this.saveGameData();
+        }
+    }
+    
+    // 检查关卡是否已解锁
+    isLevelUnlocked(level) {
+        return this.unlockedLevels.includes(level);
     }
     
     // 设置事件监听
@@ -238,12 +257,24 @@ class Game {
     
     // 选择关卡
     selectLevel(level) {
-        if (level >= 1 && level <= getTotalLevels()) {
+        if (level >= 1 && level <= getTotalLevels() && this.isLevelUnlocked(level)) {
             this.currentLevel = level;
             this.initLevel(this.currentLevel);
             this.state = GameState.PLAYING;
             this.hideAllMenus();
         }
+    }
+    
+    // 更新关卡选择界面UI
+    updateLevelSelectUI() {
+        document.querySelectorAll('.level-button').forEach(button => {
+            const level = parseInt(button.dataset.level);
+            if (this.isLevelUnlocked(level)) {
+                button.classList.remove('locked');
+            } else {
+                button.classList.add('locked');
+            }
+        });
     }
     
     // 下一关
@@ -292,6 +323,7 @@ class Game {
         this.state = GameState.LEVEL_SELECT;
         this.hideAllMenus();
         document.getElementById('levelSelect').classList.remove('hidden');
+        this.updateLevelSelectUI();
     }
     
     // 关闭关卡选择
@@ -499,6 +531,7 @@ class Game {
     // 关卡完成
     levelComplete() {
         this.state = GameState.LEVEL_COMPLETE;
+        this.unlockNextLevel();
         document.getElementById('levelCoins').textContent = this.levelCoins;
         document.getElementById('totalLevelCoins').textContent = this.totalCoins;
         this.hideAllMenus();
