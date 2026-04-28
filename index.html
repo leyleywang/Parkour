@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>像素跑酷大冒险</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- 游戏标题 -->
+        <div class="game-title">像素跑酷大冒险</div>
+        
+        <!-- 游戏画布 -->
+        <canvas id="gameCanvas" width="800" height="400"></canvas>
+        
+        <!-- UI 界面 -->
+        <div class="game-ui">
+            <!-- 信息栏 -->
+            <div class="info-bar">
+                <div class="info-item">
+                    <span class="info-label">关卡:</span>
+                    <span id="levelText" class="info-value">1</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">金币:</span>
+                    <span id="coinsText" class="info-value">0</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">总分:</span>
+                    <span id="scoreText" class="info-value">0</span>
+                </div>
+            </div>
+            
+            <!-- 控制提示 -->
+            <div class="controls-hint">按 <span class="key-hint">空格键</span> 跳跃</div>
+        </div>
+        
+        <!-- 主菜单 -->
+        <div id="mainMenu" class="menu">
+            <h1 class="menu-title">像素跑酷</h1>
+            <p class="menu-subtitle">收集金币，解锁皮肤，挑战6大关卡！</p>
+            <div class="menu-buttons">
+                <button id="startButton" class="menu-button">开始游戏</button>
+                <button id="skinButton" class="menu-button">皮肤商店</button>
+                <button id="levelSelectButton" class="menu-button">选择关卡</button>
+            </div>
+        </div>
+        
+        <!-- 关卡选择 -->
+        <div id="levelSelect" class="menu hidden">
+            <h2 class="menu-title">选择关卡</h2>
+            <div class="level-grid">
+                <button class="level-button" data-level="1">第 1 关</button>
+                <button class="level-button" data-level="2">第 2 关</button>
+                <button class="level-button" data-level="3">第 3 关</button>
+                <button class="level-button" data-level="4">第 4 关</button>
+                <button class="level-button" data-level="5">第 5 关</button>
+                <button class="level-button" data-level="6">第 6 关</button>
+            </div>
+            <button id="backFromLevel" class="menu-button back-button">返回</button>
+        </div>
+        
+        <!-- 皮肤商店 -->
+        <div id="skinShop" class="menu hidden">
+            <h2 class="menu-title">皮肤商店</h2>
+            <p class="menu-subtitle">收集金币解锁新皮肤！</p>
+            <div class="skin-grid">
+                <div class="skin-item">
+                    <div class="skin-preview" data-skin="default"></div>
+                    <div class="skin-info">
+                        <h3 class="skin-name">经典方块</h3>
+                        <p class="skin-price">已解锁</p>
+                    </div>
+                    <button class="skin-button selected" data-skin="default">已选择</button>
+                </div>
+                <div class="skin-item">
+                    <div class="skin-preview" data-skin="fire"></div>
+                    <div class="skin-info">
+                        <h3 class="skin-name">火焰方块</h3>
+                        <p class="skin-price">100 金币</p>
+                    </div>
+                    <button class="skin-button" data-skin="fire" data-price="100">解锁</button>
+                </div>
+                <div class="skin-item">
+                    <div class="skin-preview" data-skin="ice"></div>
+                    <div class="skin-info">
+                        <h3 class="skin-name">冰霜方块</h3>
+                        <p class="skin-price">200 金币</p>
+                    </div>
+                    <button class="skin-button" data-skin="ice" data-price="200">解锁</button>
+                </div>
+            </div>
+            <div class="total-coins">
+                总金币: <span id="totalCoinsText">0</span>
+            </div>
+            <button id="backFromSkin" class="menu-button back-button">返回</button>
+        </div>
+        
+        <!-- 游戏结束 -->
+        <div id="gameOver" class="menu hidden">
+            <h2 class="menu-title">游戏结束</h2>
+            <p class="menu-subtitle">你碰到了陷阱！</p>
+            <div class="score-display">
+                本关金币: <span id="currentCoins">0</span>
+            </div>
+            <div class="menu-buttons">
+                <button id="restartButton" class="menu-button">重新开始</button>
+                <button id="menuButton" class="menu-button">返回主菜单</button>
+            </div>
+        </div>
+        
+        <!-- 关卡完成 -->
+        <div id="levelComplete" class="menu hidden">
+            <h2 class="menu-title">关卡完成！</h2>
+            <div class="score-display">
+                收集金币: <span id="levelCoins">0</span>
+            </div>
+            <div class="score-display">
+                总金币: <span id="totalLevelCoins">0</span>
+            </div>
+            <div class="menu-buttons">
+                <button id="nextLevelButton" class="menu-button">下一关</button>
+                <button id="levelCompleteMenuButton" class="menu-button">返回主菜单</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- 游戏脚本 -->
+    <script type="module" src="js/game.js"></script>
+</body>
+</html>
